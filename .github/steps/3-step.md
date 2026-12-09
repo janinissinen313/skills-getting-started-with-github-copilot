@@ -130,8 +130,7 @@ If you don't get the desired results, you can try other models or provide follow
    > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
    >
    > ```prompt
-   > I've noticed there seems to be a bug.
-   > When a participant is registered, the page must be refreshed to see the change on the activity.
+   > 
    > ```
 
 1. When Copilot is finished, inspect the results and validate the registration flow on the website.
@@ -140,4 +139,5 @@ If you don't get the desired results, you can try other models or provide follow
 
 1. **Commit** and **push** all your changes to the `accelerate-with-copilot` branch.
 
-1. Wait for Mona to check your work and share the next step.
+1. Wait for Mona to check your work and share the next step.I've noticed there seems to be a bug.
+   > When a participant is registered, the page must be refreshed to see the change on the activity.
